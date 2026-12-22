@@ -1,0 +1,25 @@
+:root {
+  --page: #f8faf9;
+  --surface: #fff;
+  --text: #183c35;
+  --muted: #62756e;
+  --border: #e0e8e3;
+  --accent: #145c48;
+  --accent-soft: #e9f5ee;
+  --green: #16734b;
+  --green-soft: #eef8f2;
+  --amber: #8b5b10;
+  --amber-soft: #fff7e8;
+  --red: #b42332;
+  --red-soft: #fff0f1;
+  --radius: 16px;
+  --space: 8px;
+  --float-shadow: 0 16px 64px #0f172a14;
+  color-scheme: light;
+  font-family: 'Inter Variable', Inter, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--page);
+  font-synthesis: none;
+}
