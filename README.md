@@ -1,4 +1,4 @@
-# Voxline
+# ElevateBox
 
 For a Render deployment, use the [Render deployment guide](deploy/render/README.md)
 and the root `render.yaml` Blueprint. The repository already follows an
