@@ -117,14 +117,4 @@ The test database must be local/dedicated. Set `TEST_DATABASE_URL` as documented
 
 [Audit](docs/AUDIT.md) | [Decisions](docs/DECISIONS.md) | [Deployment](docs/DEPLOY.md) | [Runbook](docs/RUNBOOK.md) | [API](docs/API.md) | [Evaluation](docs/EVAL.md) | [Contest submission](docs/SUBMISSION.md) | [Demo script](docs/DEMO_SCRIPT.md) | [Human setup checklist](TODO_FOR_HUMAN.md)
 
-## Credits and contributions
 
-Original prototype: [Ujjwalkr0001/AI_PhoneCaller](https://github.com/Ujjwalkr0001/AI_PhoneCaller), README title "ElevateBox AI Caller". Original cascaded architecture, provider wrappers, callback parser and barge-in/sentence/silence concepts informed this upgrade. Gnani AI provides Prisma and Timbre APIs. Twilio provides telephony. The separate dialogue provider must always be credited accurately.
-
-| Team member | Contribution | Verification |
-|---|---|---|
-| Ujjwal (repository owner; confirm display name) | Original prototype and repository ownership | Confirm exact scope before submission |
-| Codex (AI engineering assistance; not a human team member) | Workspace migration, pipeline, providers, API/UI, tests and operational artifacts in this branch | Git commits and tests |
-| Other human team members - fill one row each | Human must supply names and actual contributions | Do not invent participation |
-
-The team must complete the contribution table and verify every contest claim before submitting. No public contest posts or form submissions were made by this build.
